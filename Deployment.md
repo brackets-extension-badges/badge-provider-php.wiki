@@ -7,7 +7,8 @@ Deploying requires `git`, `docker` and `docker-compose`, latest version if possi
 
 Clone the project in the directory of you choice
 ```sh
-git clone https://github.com/brackets-extension-badges/badge-provider-php && cd badge-provider-php
+git clone https://github.com/brackets-extension-badges/badge-provider-php
+cd badge-provider-php
 ```
 
 Create your `.env` at the root of the project using the provided `.env.example`.
