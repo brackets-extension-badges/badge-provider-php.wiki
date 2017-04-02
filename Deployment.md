@@ -75,4 +75,4 @@ You can run the badge provider on a new server right now, for free, during 2 hou
 
 Just go on [dply.co](https://dply.co/b/iIDjdN8z), choose a server name, location, and keep Ubuntu 16.04.
 
-Click on *create server* and wait a few minutes. The installation is logged into `/root/install.log', and your server will start on port 80 when ready.
+Click on *create server* and wait a few minutes. The installation is logged into `/root/install.log`, and your server will start on port 80 when ready.
