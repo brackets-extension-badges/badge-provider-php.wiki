@@ -30,7 +30,8 @@ rm laradock/docker-compose.yml
 cp docker/docker-compose.yml.example laradock/docker-compose.yml
 ```
 
-Run your docker containers, then edit some stuff so they can work well
+Run your docker containers, then edit some stuff so they can work well.
+Building the containers can take a few minutes.
 ```sh
 cd laradock
 docker-compose up -d nginx mysql
@@ -68,4 +69,10 @@ Add the following cron job to update data every hour (replace `DIR` with the dir
 0 * * * * cd DIR/laradock && docker-compose exec workspace sh -c 'php artisan data:update'
 ```
 
+## Automatic deployment
 
+You can run the badge provider on a new server right now, for free, during 2 hours.
+
+Just go on [dply.co](https://dply.co/b/iIDjdN8z), choose a server name, location, and keep Ubuntu 16.04.
+
+Click on *create server* and wait a few minutes. The installation is logged into `/root/install.log', and your server will start on port 80 when ready.
