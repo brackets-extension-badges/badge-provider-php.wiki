@@ -26,7 +26,8 @@ sed -i "s/\[SECRET STRING HERE\]/$SECRET/g" .env
 Add the Laradock submodule, then replace docker-compose.yml with the one in `/docker`
 ```sh
 git submodule add https://github.com/Laradock/laradock.git
-rm laradock/docker-compose.yml && cp docker/docker-compose.yml.example laradock/docker-compose.yml
+rm laradock/docker-compose.yml
+cp docker/docker-compose.yml.example laradock/docker-compose.yml
 ```
 
 Run your docker containers, then edit some stuff so they can work well
@@ -35,7 +36,8 @@ cd laradock
 docker-compose up -d nginx mysql
 docker-compose exec mysql sh -c "sed -i '/user/d' /etc/mysql/startup"
 docker-compose restart mysql
-docker-compose exec workspace sh -c 'echo "{}" > storage/app/list.json && chmod -R 777 storage'
+docker-compose exec workspace sh -c '
+    echo "{}" > storage/app/list.json && chmod -R 777 storage'
 ```
 
 Install composer dependencies
