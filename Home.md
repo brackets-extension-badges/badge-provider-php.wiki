@@ -1,1 +1,1 @@
-Welcome to the badge-provider-php wiki!
+> # [Deployment](https://github.com/brackets-extension-badges/badge-provider-php/wiki/Deployment)
